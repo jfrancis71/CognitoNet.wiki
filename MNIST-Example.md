@@ -14,7 +14,7 @@
 <<MNIST\\Data.m
 <<CNNeuralCore.m
 
-CNRead["MNIST\\LeNet1"]
+CNReadModel["MNIST\\LeNet1"]
 
 CNClassify[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]
 ```
@@ -28,7 +28,7 @@ OK, so those are the predicted outputs from the neural net classifier. Let's vis
       Transpose[{
         Map[Style[#,FontSize->35]&,
            CNClassify[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]],
-        Map[CNImage, TestImages[[1 ;; 24]]]}
+        TestImages[[1 ;; 24]]}
       ], 8] // MatrixForm
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/MNISTDemo1.png)
@@ -37,9 +37,9 @@ Note the 3 and 8 were confused in the sixth from last example.
 Let's look more carefully at this test example 19, and instead of asking for a hard classification, we will ask for the probability distribution over the possible categories:
 
     GraphicsRow[{
-       TestImages[[19]] // CNImage,
+       TestImages[[19]],
        TestLabels[[19]],
-       BarChart[CNForwardPropogate[{TestImages[[19]]}, CurrentModel], 
+       BarChart[CNForwardPropogate[TestImages[[19]], CurrentModel], 
           ChartLabels -> MNISTCategoryIndexToLabelMap]}]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/MNISTDemo2.png)
