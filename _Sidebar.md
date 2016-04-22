@@ -1,7 +1,7 @@
-* Home
-* Installation
-* Examples
-* Tutorial
-* Training
-* Playpen
-* Reference
+* [Home](https://github.com/jfrancis71/CognitoNet/wiki)
+* [Installation](https://github.com/jfrancis71/CognitoNet/wiki/Installation)
+* [Examples](https://github.com/jfrancis71/CognitoNet/wiki/Examples)
+* [Tutorial](https://github.com/jfrancis71/CognitoNet/wiki/Tutorial)
+* [Training](https://github.com/jfrancis71/CognitoNet/wiki/Training)
+* [Playpen](https://github.com/jfrancis71/CognitoNet/wiki/Playpen)
+* [Reference](https://github.com/jfrancis71/CognitoNet/wiki/Reference)
