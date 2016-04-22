@@ -26,6 +26,7 @@ The first argument to CNFaceAndGenderDetection  controls whether it presents the
 
 To find faces within an image you can use the following illustrated functions. This searches across positions and different scales. There is a CNFaceLocalization function which is equivalent, but doesn't attempt gender recognition.
 
+    CNFaceWithGenderLocalization[CNImportImage["ExampleData/lena.tif", 128]]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo4.png)
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo5.png)
