@@ -1,4 +1,4 @@
-#Prototypes
+#Arguments
 CNClassificationPerformance[inputs,target labels,net,category map]
 
 #Description
