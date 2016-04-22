@@ -38,6 +38,11 @@ The function assumes the network is a classification type of network with a 1ofK
 It will classify each input example according to which category it is most likely to fall into. Note the caller will have to produce the appropriate labelling for each output. For example category 4 for MNIST corresponds to recognising the digit 3 (the first category is the digit 0). For CIFAR-10 it may be appropriate to map the category label output into a textual output.
 
     In[22]:= CNClassify[
-       TestImages[[207 ;; 207]], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]
+       TestImages[[207]], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]
 
-    Out[22]= {"airplane"}
+    Out[22]= "airplane"
+
+    In[23]:= CNClassify[
+       TestImages[[207;;208]], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]
+
+    Out[24]= {"airplane","dog"}
