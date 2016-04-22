@@ -8,13 +8,13 @@ Install it in a subdirectory called CIFAR10 under your $CNModelDir directory.
     <<CIFAR10\\Data.m
     <<CNNeuralCore.m
     
-    CNRead["CIFAR10\\CIFAR10Net1"];
+    CNReadModel["CIFAR10\\CIFAR10Net1"];
 
     Partition[
       Transpose[{
         Map[Style[#, FontSize -> 15] &,
            CNClassify[TestImages[[1 ;; 24]], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]],
-        Map[CNColImage, TestImages[[1 ;; 24]]]
+        TestImages[[1 ;; 24]]
         }
       ], 8] // MatrixForm
 
