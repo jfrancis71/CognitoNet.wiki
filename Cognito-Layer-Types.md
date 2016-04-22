@@ -14,3 +14,7 @@ MNISTLeNet1={
 ````
 
 These are all symbols and or heads which are not evaluated when the above line executes, except for the symbols ending in 'Init' which are functions. These functions evaluate to the relevant data structure with appropriately initialized weights.
+
+* [FullyConnected1DTo1D](https://github.com/jfrancis71/CognitoNet/wiki/FullyConnected1DTo1D)
+
+* [Convolve2DToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/Convolve2DToFilterBank)
