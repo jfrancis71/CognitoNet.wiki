@@ -1,6 +1,6 @@
 #Main Cognito Functions
 
-* [Layer Types](https://github.com/jfrancis71/CognitoNet/wiki/Cognito-Layer-Types)
+* [Layer Types](https://github.com/jfrancis71/CognitoNet/wiki/Reference-For-Neural-Network-Layers)
 
 * [Functions](https://github.com/jfrancis71/CognitoNet/wiki/Functions)
 
