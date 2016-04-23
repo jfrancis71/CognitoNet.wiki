@@ -31,7 +31,7 @@ OK, so those are the predicted outputs from the neural net classifier. Let's vis
         TestImages[[1 ;; 24]]}
       ], 8] // MatrixForm
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/MNISTDemo1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/MNIST-Example/MNISTDemo1.png)
 Note the 3 and 8 were confused in the sixth from last example.
 
 Let's look more carefully at this test example 19, and instead of asking for a hard classification, we will ask for the probability distribution over the possible categories:
@@ -42,6 +42,6 @@ Let's look more carefully at this test example 19, and instead of asking for a h
        BarChart[CNForwardPropogate[TestImages[[19]], CurrentModel], 
           ChartLabels -> MNISTCategoryIndexToLabelMap]}]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/MNISTDemo2.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/MNIST-Example/MNISTDemo2.png)
 
 So, we can see that the official MNIST label was a 3 for this digit, but we can see from our probability distribution that although 3 was not the highest probability label, it was the second highest.
