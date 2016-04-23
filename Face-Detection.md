@@ -11,15 +11,15 @@ Attach a camera to the computer and run:
     <<Face\\FaceNet.m
     CNFaceDetection[True, 0]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo1.png)
 
     CNFaceAndGenderDetection[True,18]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo2.png) 
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo2.png) 
 
     CNFaceAndGenderDetection[True,18]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo3.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo3.png)
 
 
 The first argument to CNFaceAndGenderDetection  controls whether it presents the image as the camera sees it, or to reverse it in a way that mimics a mirror. Which is better is a matter of personal preference. The second argument just puts spaces before the main output, this is useful if you are using a built in camera above the screen and want to horizontally align the output with the webcam (to make it more like a mirror). These two functions do not return (abort to exit), but run continuously at approximately frame rate depending on computer speed.
@@ -27,9 +27,9 @@ The first argument to CNFaceAndGenderDetection  controls whether it presents the
 To find faces within an image you can use the following illustrated functions. This searches across positions and different scales. There is a CNFaceLocalization function which is equivalent, but doesn't attempt gender recognition.
 
     CNFaceWithGenderLocalization[CNImportImage["ExampleData/lena.tif", 128]]
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo4.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo4.png)
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/FaceDemo5.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo5.png)
 
 Video Demo:<https://www.youtube.com/watch?v=TdRtUnSppB0>
 
