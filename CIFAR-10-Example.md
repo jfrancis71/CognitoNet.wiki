@@ -18,10 +18,10 @@ Install it in a subdirectory called CIFAR10 under your $CNModelDir directory.
         }
       ], 8] // MatrixForm
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/CIFAR10Demo1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/CIFAR-10-Example/CIFAR10Demo1.png)
 
 It makes a few mistakes, especially on the first line, but overall it has classified about 75% of the images correctly, which is about in line with the validation performance. Note those test images were not available during training.
 
 If we have a look at the second test image which was classified as an automobile, we can see that the ship was its second best guess:
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/CIFAR10Demo2.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/CIFAR-10-Example/CIFAR10Demo2.png)
