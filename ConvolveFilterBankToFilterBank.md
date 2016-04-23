@@ -32,7 +32,7 @@ The 7'th layer also is a ConvolutionFilterBankToFilterBank layer. There are 32 i
 
 32
 
-Table[Image[CurrentModel[[7, 1, t, 2, 13]]] // Image // 
+Table[Image[CurrentModel[[7, 1, t, 2, 13]]] // 
   ImageAdjust, {t, 1, 32}]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/ConvolveFilterBankToFilterBank/Out3.png)
