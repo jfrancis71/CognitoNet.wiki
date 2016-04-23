@@ -34,4 +34,4 @@ We can go on to build an output layer and complete the XOR network:
     XORNetwork = {hiddenLayer, Logistic, outputLayer, Logistic};
     CNForwardPropogate[inputs, XORNetwork][[All, 1]]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/FullyConnected1DTo1D/ExampleOut2.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/FullyConnected1DTo1D/ExampleOutnew2.png)
