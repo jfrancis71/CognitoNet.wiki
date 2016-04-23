@@ -3,11 +3,11 @@ The neural network data structure is comprised of a list of layers.
 Many layer types are supported:
 
 1 Linear Layers:
-- FullyConnected1DTo1D
-- Convolve2D
-- Convolve2DToFilterBank
-- ConvolveFilterBankTo2D
-- ConvolveFilterBankToFilterBank
+* [FullyConnected1DTo1D](https://github.com/jfrancis71/CognitoNet/wiki/FullyConnected1DTo1D)
+* [Convolve2D](https://github.com/jfrancis71/CognitoNet/wiki/Convolve2D)
+* [Convolve2DToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/Convolve2DToFilterBank)
+* [ConvolveFilterBankTo2D](https://github.com/jfrancis71/CognitoNet/wiki/ConvolveFilterBankTo2D)
+* [ConvolveFilterBankToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/ConvolveFilterBankToFilterBank)
 
 2 Non-Linear Layers:
 - Logistic
