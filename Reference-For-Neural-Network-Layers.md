@@ -18,7 +18,7 @@ Many layer types are supported:
 * [Softmax](https://github.com/jfrancis71/CognitoNet/wiki/Softmax)
 
 3 Reshaping Layers:
-* [Adaptor3DTo1D](https://github.com/jfrancis71/CognitoNet/wiki/Adaptor3DTo1D)
+* [AdaptorFilterBankTo1D](https://github.com/jfrancis71/CognitoNet/wiki/AdaptorFilterBankTo1D)
 * [PadFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/PadFilterBank)
 * [SubsampleFilterBankToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/SubsampleFilterBankToFilterBank)
 * [PadFilter](https://github.com/jfrancis71/CognitoNet/wiki/PadFilter)
