@@ -10,18 +10,18 @@ Many layer types are supported:
 * [ConvolveFilterBankToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/ConvolveFilterBankToFilterBank)
 
 2 Non-Linear Layers:
-- Logistic
-- Tanh
-- ReLU
-- MaxPoolingFilterBankToFilterBank
-- MaxConvolveFilterBankToFilterBank
-- Softmax
+* [Logistic](https://github.com/jfrancis71/CognitoNet/wiki/Logistic)
+* [Tanh](https://github.com/jfrancis71/CognitoNet/wiki/Tanh)
+* [ReLU](https://github.com/jfrancis71/CognitoNet/wiki/ReLU)
+* [MaxPoolingFilterBankToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/MaxPoolingFilterBankToFilterBank)
+* [MaxConvolveFilterBankToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/MaxConvolveFilterBankToFilterBank)
+* [Softmax](https://github.com/jfrancis71/CognitoNet/wiki/Softmax)
 
 3 Reshaping Layers:
-- Adaptor3DTo1D
-- PadFilterBank
-- SubsampleFilterBankToFilterBank
-- PadFilter
+* [Adaptor3DTo1D](https://github.com/jfrancis71/CognitoNet/wiki/Adaptor3DTo1D)
+* [PadFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/PadFilterBank)
+* [SubsampleFilterBankToFilterBank](https://github.com/jfrancis71/CognitoNet/wiki/SubsampleFilterBankToFilterBank)
+* [PadFilter](https://github.com/jfrancis71/CognitoNet/wiki/PadFilter)
 
 4 Utility Layers
  - Dropout
