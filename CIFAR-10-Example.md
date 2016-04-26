@@ -24,4 +24,9 @@ It makes a few mistakes, especially on the first line, but overall it has classi
 
 If we have a look at the second test image which was classified as an automobile, we can see that the ship was its second best guess:
 
+    TestImages[[2]]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/CIFAR-10-Example/CIFAR10Demo2.png)
+
+    BarChart[CNForwardPropogate[TestImages[[2]], CurrentModel], 
+       ChartLabels -> CIFAR10CategoryIndexToTxtLabelMap]
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/CIFAR-10-Example/CIFAR10Demo3.png)
