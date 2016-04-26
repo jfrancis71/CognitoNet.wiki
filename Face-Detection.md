@@ -31,6 +31,9 @@ To find faces within an image you can use the following illustrated functions. T
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo5.png)
 
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo6.png)
+
+
 Video Demo:<https://www.youtube.com/watch?v=TdRtUnSppB0>
 
 Each frame for this video was processed using a width of 640. It uses a significant amount of memory (several GB) and takes about 3 minutes on a modern server. The previous images (at lower widths) run happily on an old laptop.
