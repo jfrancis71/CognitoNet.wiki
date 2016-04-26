@@ -13,11 +13,11 @@ Attach a camera to the computer and run:
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo1.png)
 
-    CNFaceAndGenderDetection[True,18]
+    CNFaceWithGenderDetection[True,18]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo2.png) 
 
-    CNFaceAndGenderDetection[True,18]
+    CNFaceWithGenderDetection[True,18]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/Face-Detection/FaceDemo3.png)
 
