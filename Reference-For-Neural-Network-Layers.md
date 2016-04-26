@@ -24,7 +24,7 @@ Many layer types are supported:
 * [PadFilter](https://github.com/jfrancis71/CognitoNet/wiki/PadFilter)
 
 4 Utility Layers
- - Dropout
+ * [Dropout](https://github.com/jfrancis71/CognitoNet/wiki/Dropout)
 
 The neural network data structure holds all the parameters relevant for defining a neural network, eg biases for all the neurons in the model and all the weights and convolutional weight masks. This is typically around 500KB of data for the types of neural models this library is designed to work with.
 
