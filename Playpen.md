@@ -1,25 +1,23 @@
-    << CNNeuralCore.m
+    <<CNNeuralCore.m
     CNReadModel["CIFAR10\\CIFAR10Net1"]
-    << CIFAR10\\Data.m
-    (testImage = TrainingImages[[40001]]) // CNColImage
+    <<CIFAR10\\Data.m
+    testImage = TrainingImages[[40001]]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out1.png)
 
 
 What images are closest to this car in pixel space (within that block of 100 images)?
 
-    Map[CNColImage, 
-       Nearest[TrainingImages[[40002 ;; 40100]], TrainingImages[[40001]], 10,
-          DistanceFunction -> (EuclideanDistance[#1//Flatten, #2//Flatten] &)]]
+    Nearest[TrainingImages[[40002 ;; 40100]], TrainingImages[[40001]], 10,
+       DistanceFunction -> (EuclideanDistance[ImageData[#1]//Flatten, ImageData[#2]//Flatten] &)]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out2.png)
 
 
 What images are closest to this car, using the space defined by the 17'th layer of the CIFAR10 neural network? This is the layer just before we collapse down to the 10 categories, and for each example will be a vector of 1024 real elements.
 
-    Map[CNColImage, 
-       Nearest[TrainingImages[[40002 ;; 40100]], TrainingImages[[40001]], 10,
-          DistanceFunction -> (EuclideanDistance[
-             CNForwardPropogate[{#1}, CurrentModel[[1 ;; 17]]][[1]], 
-             CNForwardPropogate[{#2}, CurrentModel[[1 ;; 17]]][[1]]] &)]]
+    Nearest[TrainingImages[[40002 ;; 40100]], TrainingImages[[40001]], 10,
+       DistanceFunction -> (EuclideanDistance[
+          CNForwardPropogate[#1, CurrentModel[[1 ;; 17]]], 
+          CNForwardPropogate[#2, CurrentModel[[1 ;; 17]]]] &)]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out3.png)
 
 Notice how it looks a lot more car-like.
@@ -29,15 +27,15 @@ Perhaps if you were interested in searching for similar images, using this space
 You can see how the images are distributed across the pixel and neural net spaces in a bubble chart:
 
     BubbleChart[{
-          Map[EuclideanDistance[testImage // Flatten, # // Flatten] &, 
+          Map[EuclideanDistance[testImage // ImageData // Flatten, # // ImageData // Flatten] &, 
              TrainingImages[[40002 ;; 40100]]],
           Map[EuclideanDistance[
-                CNForwardPropogate[{testImage}, CurrentModel[[1 ;; 17]]][[1]], 
-                CNForwardPropogate[{#}, CurrentModel[[1 ;; 17]]][[1]]] &, 
+                CNForwardPropogate[testImage, CurrentModel[[1 ;; 17]]], 
+                CNForwardPropogate[#, CurrentModel[[1 ;; 17]]]] &, 
              TrainingImages[[40002 ;; 40100]]],
           ConstantArray[1, 99]
        } // Transpose,
-       ChartElements -> Map[CNColImage, TrainingImages[[40002 ;; 40100]]],
+       ChartElements -> TrainingImages[[40002 ;; 40100]],
        FrameLabel -> {"Pixel Space", "Neural Net Space"}
     ]
 
@@ -53,7 +51,7 @@ We can use this 1024-space to connect images together. We can define two images 
 
 
     picSpace = 
-       Map[CNColImage, TrainingImages[[40001 ;; 40100]]]; picSpace[[1 ;; 3]]
+       TrainingImages[[40001 ;; 40100]]; picSpace[[1 ;; 3]]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out6.png)
 
