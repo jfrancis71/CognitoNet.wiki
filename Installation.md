@@ -2,8 +2,12 @@
 
 2. You need to setup Mathematica so it knows where to find the CognitoNet files:
 
-      On my system I altered file: "C:\\Users\\Julian\\AppData\\Roaming\\Mathematica\\Kernel\\init.m"
-      and added the following lines:
+    - Mathematica needs to know where to find the CognitoNet code.
+    - CognitoNet needs to know where to find the training models.
+    - CognitoNet needs to know where to find the datasets.
+
+   On my system I altered file: "C:\\Users\\Julian\\AppData\\Roaming\\Mathematica\\Kernel\\init.m"
+   and added the following lines:
 
             (* CognitoNet additions *)
             $Path=AppendTo[$Path,"C:\\users\\julian\\My Documents\\github\\CognitoNet\\lib"];
