@@ -10,4 +10,10 @@ Note it is quite common to want to forward propogate using only a single input. 
 
 #Example
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/RefCNForwardPropogateExample1.png)
+    << CNNeuralCore.m
+    << MNIST\\Data.m
+    CNReadModel["MNIST\\LeNet1"]
+    {TestImages[[1]],
+     BarChart[CNForwardPropogate[TestImages[[1]], CurrentModel], 
+        ChartLabels -> MNISTCategoryIndexToLabelMap]}
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNForwardPropogate/Example1.png)
