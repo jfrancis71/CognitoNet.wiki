@@ -1,4 +1,4 @@
-#Tutorial
+#Overview
 
 * [Overview of Neural Network Layers](https://github.com/jfrancis71/CognitoNet/wiki/Overview-of-Neural-Network-Layers)
 
