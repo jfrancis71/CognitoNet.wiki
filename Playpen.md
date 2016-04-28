@@ -64,4 +64,4 @@ We can use this 1024-space to connect images together. We can define two images 
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out7.png)
 
-Notice it looks as if many of the images are clustering in a semantic sense.
+Notice it looks as if many of the images are clustering in a semantic sense. Look at the two trucks in the middle top, one red and the other yellow. Notice they are connected even though the images have little in the way of color similarity.
