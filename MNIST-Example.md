@@ -45,3 +45,7 @@ Let's look more carefully at this test example 19, and instead of asking for a h
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/MNIST-Example/MNISTDemo2.png)
 
 So, we can see that the official MNIST label was a 3 for this digit, but we can see from our probability distribution that although 3 was not the highest probability label, it was the second highest.
+
+#Reference
+[LeCun et al., 1998a]
+Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. "Gradient-based learning applied to document recognition." Proceedings of the IEEE, 86(11):2278-2324, November 1998 http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf
