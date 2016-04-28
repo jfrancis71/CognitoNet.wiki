@@ -37,3 +37,12 @@ To find faces within an image you can use the following illustrated functions. T
 Video Demo:<https://www.youtube.com/watch?v=TdRtUnSppB0>
 
 Each frame for this video was processed using a width of 640. It uses a significant amount of memory (several GB) and takes about 3 minutes on a modern server. The previous images (at lower widths) run happily on an old laptop.
+
+#Reference
+
+The neural network was originally trained using data supplied by:
+
+H.-W. Ng, S. Winkler., Proc. IEEE International Conference on Image Processing (ICIP), Paris, France, Oct. 27-30, 2014.,
+ http://vintage.winklerbros.net/Publications/icip2014a.pdf
+
+http://vintage.winklerbros.net/facescrub.html
