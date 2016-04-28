@@ -30,3 +30,6 @@ If we have a look at the second test image which was classified as an automobile
     BarChart[CNForwardPropogate[TestImages[[2]], CurrentModel], 
        ChartLabels -> CIFAR10CategoryIndexToTxtLabelMap]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/CIFAR-10-Example/CIFAR10Demo3.png)
+
+#Reference
+Krizhevsky, Alex, 2009, Learning Multiple Layers of Features from Tiny Images. https://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf
