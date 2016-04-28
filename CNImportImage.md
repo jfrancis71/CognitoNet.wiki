@@ -17,4 +17,4 @@ The main purpose of this function is to provide a compact way to both resize an 
 #Examples
 
     CNImportImage["ExampleData/lena.tif", 128]
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/References/Functions/CNImportImage/ans1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNImportImage/ans1.png)
