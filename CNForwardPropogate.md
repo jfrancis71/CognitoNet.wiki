@@ -10,8 +10,8 @@ Note it is quite common to want to forward propogate using only a single input. 
 
 #Example
 
-    << CNNeuralCore.m
-    << MNIST\\Data.m
+    <<CNNeuralCore.m
+    <<MNIST\\Data.m
     CNReadModel["MNIST\\LeNet1"]
     {TestImages[[1]],
      BarChart[CNForwardPropogate[TestImages[[1]], CurrentModel], 
