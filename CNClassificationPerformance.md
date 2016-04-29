@@ -8,17 +8,21 @@ This assumes the network produces a categorical type output (like MNIST) and ret
 
     <<CNNeuralCore.m
     CNRead["MNIST\\LeNet1"];
-    In[75]:= CNClassificationPerformance[TestImages[[1 ;; 1000]], 
-       TestLabels[[1 ;; 1000]], CurrentModel, MNISTCategoryIndexToLabelMap]
+    In[75]:= CNClassificationPerformance[TestSet[[1 ;; 1000]], 
+       CurrentModel, MNISTCategoryIndexToLabelMap]
 
     Out[75]= 0.98
 
 
     In[7]:= CNRead["CIFAR10\\CIFAR10Net1"]
 
-    In[8]:= << CIFAR10\\Data.m
+    In[8]:= <<CIFAR10\\Data.m
 
-    In[9]:= CNClassificationPerformance[TestImages[[1 ;; 1000]], 
-       TestLabels[[1 ;; 1000]], CurrentModel, CIFAR10CategoryIndexToLabelMap]
+    In[9]:= TestSet[[1;;10]]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNClassificationPerformance/TestSetOut.png)
+
+    In[9]:= CNClassificationPerformance[TestSet[[1 ;; 1000]], 
+       CurrentModel, CIFAR10CategoryIndexToLabelMap]
 
     Out[9]= 0.751
