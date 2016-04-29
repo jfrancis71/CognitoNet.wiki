@@ -36,11 +36,9 @@ Note the 3 and 8 were confused in the sixth from last example.
 
 Let's look more carefully at this test example 19, and instead of asking for a hard classification, we will ask for the probability distribution over the possible categories:
 
-    GraphicsRow[{
-       TestImages[[19]],
-       TestLabels[[19]],
-       BarChart[CNForwardPropogate[TestImages[[19]], CurrentModel], 
-          ChartLabels -> MNISTCategoryIndexToLabelMap]}]
+    {TestSet[[19]], 
+     BarChart[CNForwardPropogate[TestImages[[19]], CurrentModel], 
+          ChartLabels -> MNISTCategoryIndexToLabelMap]}
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Examples/MNIST-Example/MNISTDemo2.png)
 
