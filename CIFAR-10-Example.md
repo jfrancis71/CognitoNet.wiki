@@ -1,10 +1,16 @@
-First download and install a pretrained CIFAR-10 model:
 
-Go to <https://sites.google.com/site/julianwfrancis/cognitonet-pretrained-models>
-and download the file CIFAR10Net1.
+1.  Download and install the CIFAR-10 data set.
+    It is currently available from https://www.cs.toronto.edu/~kriz/cifar.html
+    you need the CIFAR-10 binary C version.
+    There are 6 files ending in .bin. Each of these should be downloaded and uncompressed into the $CNDataDir/CIFAR10directory.
 
-Install it in a subdirectory called CIFAR10 under your $CNModelDir directory.
+2. Download and install a pretrained CIFAR-10 model.
+   Go to <https://sites.google.com/site/julianwfrancis/cognitonet-pretrained-models>
+   and download the file CIFAR10Net1.
+   Install it in a subdirectory called CIFAR10 under your $CNModelDir directory.
    
+3. Example Code
+
     <<CIFAR10\\Data.m
     <<CNNeuralCore.m
     
