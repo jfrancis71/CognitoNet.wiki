@@ -8,4 +8,6 @@
 
 [CNForwardPropogate](https://github.com/jfrancis71/CognitoNet/wiki/CNForwardPropogate)
 
+[CNGradientDescent](https://github.com/jfrancis71/CognitoNet/wiki/CNGradientDescent)
+
 [CNReadModel](https://github.com/jfrancis71/CognitoNet/wiki/CNReadModel)
