@@ -11,3 +11,5 @@
 [CNGradientDescent](https://github.com/jfrancis71/CognitoNet/wiki/CNGradientDescent)
 
 [CNReadModel](https://github.com/jfrancis71/CognitoNet/wiki/CNReadModel)
+
+[CNTrainModel](https://github.com/jfrancis71/CognitoNet/wiki/CNTrainModel)
