@@ -1,6 +1,6 @@
 ###1. Pull the repository from github.
 
-###2. You need to setup Mathematica so it knows where to find the CognitoNet files:
+###2. Setup Mathematica so it knows where to find the CognitoNet files:
 
     - Mathematica needs to know where to find the CognitoNet code.
     - CognitoNet needs to know where to find the training models.
