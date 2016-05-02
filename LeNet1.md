@@ -23,6 +23,13 @@
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/LeNet1/Out1.png)
 
+
+    CNCategoricalClassificationAccuracy[ 
+       TrainingSet[[59001 ;; 60000]], CurrentModel, MNISTCategoryIndexToLabelMap]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/LeNet1/Out2.png)
+
+
 #Reference
    See Yann Le Cunn et al 1995:
    Network Architecture: Convolutional Network (see Figure 1 in below paper)
