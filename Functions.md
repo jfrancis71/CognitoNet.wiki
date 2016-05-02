@@ -10,6 +10,8 @@
 
 [CNGradientDescent](https://github.com/jfrancis71/CognitoNet/wiki/CNGradientDescent)
 
+[CNMiniBatchTrainCategoricalModel](https://github.com/jfrancis71/CognitoNet/wiki/CNMiniBatchTrainCategoricalModel)
+
 [CNReadModel](https://github.com/jfrancis71/CognitoNet/wiki/CNReadModel)
 
 [CNTrainModel](https://github.com/jfrancis71/CognitoNet/wiki/CNTrainModel)
