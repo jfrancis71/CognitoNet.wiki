@@ -5,7 +5,7 @@
        ConvolveFilterBankToFilterBankInit[4,12,5],Tanh,
        MaxPoolingFilterBankToFilterBank,
        AdaptorFilterBankTo1D[12,4,4],
-       FullyConnected1DTo1DInit[12*4*4,10],
+       FullyConnected1DToScalarInit[12*4*4,10],
        Softmax
     };
 
