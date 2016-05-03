@@ -14,7 +14,7 @@
 <<MNIST\\Data.m
 <<CNNeuralCore.m
 
-CurrentModel = CNReadModel["MNIST\\LeNet1"]
+CurrentModel = CNReadModel["MNIST\\LeNet1"];
 
 CNClassifyCategoricalModel[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]
 ```
