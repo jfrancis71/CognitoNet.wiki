@@ -14,9 +14,9 @@
 <<MNIST\\Data.m
 <<CNNeuralCore.m
 
-CNReadModel["MNIST\\LeNet1"]
+CurrentModel = CNReadModel["MNIST\\LeNet1"]
 
-CNClassify[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]
+CNClassifyCategoricalModel[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]
 ```
 
 {7, 2, 1, 0, 4, 1, 4, 9, 5, 9, 0, 6, 9, 0, 1, 5, 9, 7, 8, 4, 9, 6, 6,
@@ -27,7 +27,7 @@ OK, so those are the predicted outputs from the neural net classifier. Let's vis
     Partition[
       Transpose[{
         Map[Style[#,FontSize->35]&,
-           CNClassify[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]],
+           CNClassifyCategoricalModel[TestImages[[1 ;; 24]], CurrentModel, MNISTCategoryIndexToLabelMap]],
         TestImages[[1 ;; 24]]}
       ], 8] // MatrixForm
 
