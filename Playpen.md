@@ -1,5 +1,5 @@
     <<CNNeuralCore.m
-    CNReadModel["CIFAR10\\CIFAR10Net1"]
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
     <<CIFAR10\\Data.m
     testImage = TrainingImages[[40001]]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out1.png)
