@@ -4,6 +4,14 @@
     you need the CIFAR-10 binary C version.
     There are 6 files ending in .bin. Each of these should be downloaded and uncompressed into the $CNDataDir/CIFAR10directory.
 
+    Partition\[
+      Transpose\[{
+        Map[Style[#, FontSize -> 15] &,
+           CNClassifyCategoricalModel\[TestImages\[\[1 ;; 24\]\], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap\]\],
+        TestImages\[\[1 ;; 24\]\]
+        }
+      ], 8] // MatrixForm
+
 2. Download and install a pretrained CIFAR-10 model.
    Go to <https://sites.google.com/site/julianwfrancis/cognitonet-pretrained-models>
    and download the file CIFAR10Net1.
@@ -11,10 +19,12 @@
    
 3. Example Code
 
-    <<CIFAR10\\Data.m
+Let's classify some of the CIFAR code:
+
+    <<CIFAR10\\\\Data.m
 
     <<CNNeuralCore.m
-    
+   
     CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
 
     Partition[
