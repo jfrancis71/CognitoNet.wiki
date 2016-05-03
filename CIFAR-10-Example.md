@@ -14,12 +14,12 @@
     <<CIFAR10\\Data.m
     <<CNNeuralCore.m
     
-    CNReadModel["CIFAR10\\CIFAR10Net1"];
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
 
     Partition[
       Transpose[{
         Map[Style[#, FontSize -> 15] &,
-           CNClassify[TestImages[[1 ;; 24]], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]],
+           CNClassifyCategoricalModel[TestImages[[1 ;; 24]], CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]],
         TestImages[[1 ;; 24]]
         }
       ], 8] // MatrixForm
