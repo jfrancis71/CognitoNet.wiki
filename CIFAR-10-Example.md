@@ -12,6 +12,7 @@
 3. Example Code
 
     <<CIFAR10\\Data.m
+
     <<CNNeuralCore.m
     
     CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
