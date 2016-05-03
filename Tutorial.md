@@ -19,11 +19,11 @@ Let's load up CognitoNet:
 
 and install a CIFAR-10 recognition model:
 
-    CNReadModel["CIFAR10\\CIFAR10Net1"]
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
 
 But what actually is it?
 
-    CNClassify[
+    CNClassifyCategoricalModel[
        TrainingImages[[240]], CurrentModel, \
        CIFAR10CategoryIndexToTxtLabelMap]
 
