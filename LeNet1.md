@@ -12,7 +12,7 @@
        Softmax
     };
 
-    CNMiniBatchTrainCategoricalModel[CurrentModel, 
+    CNMiniBatchTrainCategoricalModel[MNISTLeNet1Init, 
        TrainingSet[[1 ;; 59000]], CNCategoricalLoss,
        MNISTCategoryIndexToLabelMap,
        {ValidationSet -> TrainingSet[[59001 ;; 60000]],
