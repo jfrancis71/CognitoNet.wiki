@@ -1,8 +1,8 @@
 #Functions
 
-[CNCategoricalClassificationAccuracy](https://github.com/jfrancis71/CognitoNet/wiki/CNCategoricalClassificationAccuracy)
+[CNClassifyCategoricalModel](https://github.com/jfrancis71/CognitoNet/wiki/CNClassifyCategoricalModel)
 
-[CNClassify](https://github.com/jfrancis71/CognitoNet/wiki/CNClassify)
+[CNCategoricalClassificationAccuracy](https://github.com/jfrancis71/CognitoNet/wiki/CNCategoricalClassificationAccuracy)
 
 [CNDescription](https://github.com/jfrancis71/CognitoNet/wiki/CNDescription)
 
