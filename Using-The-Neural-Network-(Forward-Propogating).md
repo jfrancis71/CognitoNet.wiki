@@ -39,6 +39,13 @@ Note that the 1st input to CNForwardPropogate is always a list of examples even 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out3.png)
 
 
+
+
+The output is the output appropriate to the neural network. For example MNIST and CIFAR-10 outputs look like 100 * 10, assuming there were 100 inputs. These examples use a 1ofK code. So for example a value of 0.7 at position [[23,7]] in the output indicates there is a 70% probability of category 7 for input example 23.
+
+The binary classification neural nets would typically have an output structure 100*1 where the one is indicating only a single neuron in the output layer and represents the probability that the input belongs to that class. This situation would be typical of a neural network whose final layer was a Logistic layer.
+
+Note it is not necessary to forward propogate all the way through the network in one call. The network is modular, and you can split the forward propogation into two phases. This can be useful to inspect intermediate layers in the net. Below we forward propogate up to and including layer 12, have a look at the 1'st 16 filters in that layer (run on test example 207) and then continue the forward propogation to the final layer. We verify that the result is indeed the same as a single forward propogation call.
     CNDescription[CurrentModel]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out4.png)
@@ -63,14 +70,6 @@ Note that the 1st input to CNForwardPropogate is always a list of examples even 
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out8.png)
 
-
-The output is the output appropriate to the neural network. For example MNIST and CIFAR-10 outputs look like 100 * 10, assuming there were 100 inputs. These examples use a 1ofK code. So for example a value of 0.7 at position [[23,7]] in the output indicates there is a 70% probability of category 7 for input example 23.
-
-The binary classification neural nets would typically have an output structure 100*1 where the one is indicating only a single neuron in the output layer and represents the probability that the input belongs to that class. This situation would be typical of a neural network whose final layer was a Logistic layer.
-
-Note it is not necessary to forward propogate all the way through the network in one call. The network is modular, and you can split the forward propogation into two phases. This can be useful to inspect intermediate layers in the net. Below we forward propogate up to and including layer 12, have a look at the 1'st 16 filters in that layer (run on test example 207) and then continue the forward propogation to the final layer. We verify that the result is indeed the same as a single forward propogation call.
-
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/ForwardPropDemo2.png)
 
 # Classification
 
