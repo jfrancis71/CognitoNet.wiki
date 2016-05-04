@@ -19,8 +19,50 @@ CIFAR-10 inputs look like an array of 100 * 3 * 32 * 32, where 100 would be the 
 
 Note that the 1st input to CNForwardPropogate is always a list of examples even if you are interested in only one image, in which case the 1st argument would be {example image}.
 
+    <<CIFAR10\\Data.m
+    <<CNNeuralCore.m
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
+    CIFAR10CategoryIndexToTxtLabelMap
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/ForwardPropDemo1.png)
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out1.png)
+
+    CNForwardPropogate[TestImages[[207]], CurrentModel]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out2.png)
+
+
+    {TestImages[[207]], 
+       BarChart[CNForwardPropogate[TestImages[[207]], CurrentModel], 
+          ChartLabels -> CIFAR10CategoryIndexToTxtLabelMap]}
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out3.png)
+
+
+    CNDescription[CurrentModel]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out4.png)
+
+    fd1 = CNForwardPropogate[ TestImages[[207 ;; 207]], 
+       CurrentModel[[1 ;; 12]]]; fd1 // Dimensions
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out5.png)
+
+    Partition[Map[Image, fd1[[1]]][[1 ;; 16]], 4] // MatrixForm
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out6.png)
+
+
+    fd2 = CNForwardPropogate[ fd1, 
+       CurrentModel[[13 ;; -1]] ]; fd2 // Dimensions
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out7.png)
+
+
+    fd2 == CNForwardPropogate[ TestImages[[207 ;; 207]], CurrentModel ]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Overview/Using%20The%20Neural%20Network/Out8.png)
+
 
 The output is the output appropriate to the neural network. For example MNIST and CIFAR-10 outputs look like 100 * 10, assuming there were 100 inputs. These examples use a 1ofK code. So for example a value of 0.7 at position [[23,7]] in the output indicates there is a 70% probability of category 7 for input example 23.
 
