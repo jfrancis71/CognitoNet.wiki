@@ -1,6 +1,6 @@
 #Functions
 
-[CNClassificationPerformance](https://github.com/jfrancis71/CognitoNet/wiki/CNClassificationPerformance)
+[CNCategoricalClassificationAccuracy](https://github.com/jfrancis71/CognitoNet/wiki/CNCategoricalClassificationAccuracy)
 
 [CNClassify](https://github.com/jfrancis71/CognitoNet/wiki/CNClassify)
 
