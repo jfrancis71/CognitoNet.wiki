@@ -15,7 +15,7 @@ inputs should be shaped appropriately to the input layer of the neural network, 
 
     <<CNNeuralCore.m
     <<MNIST\\Data.m
-    CNReadModel["MNIST\\LeNet1"]
+    CurrentModel = CNReadModel["MNIST\\LeNet1"];
     {TestImages[[1]],
      BarChart[CNForwardPropogate[TestImages[[1]], CurrentModel], 
         ChartLabels -> MNISTCategoryIndexToLabelMap]}
