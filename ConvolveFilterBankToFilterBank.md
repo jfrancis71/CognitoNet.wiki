@@ -12,7 +12,7 @@ The 2'nd layer of the CIFARNet1 builds a filter bank by applying several filter 
 
     <<CNNeuralCore.m
 
-    CNReadModel["CIFAR10\\CIFAR10Net1"]
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"]
 
     CNDescription[CurrentModel]
 
