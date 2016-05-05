@@ -24,7 +24,7 @@ We can try and add some momentum to the training process to speed it up:
 
     MyTrainedModel = 
        CNTrainModel[ XORInit, trainingSet, 
-       CNCrossEntropyLoss, {MaxEpoch -> 500, MomentumDecay -> 0.9, 
+       CNCrossEntropyLoss, {MaxEpoch -> 500, Momentum -> 0.9, 
        LearningRate -> 1}]
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNTrainModel/Out4.png)
 
