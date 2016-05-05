@@ -22,7 +22,7 @@ It's a little slow. Let's add some momentum to this:
        TrainingSet[[1 ;; 59000]], CNCategoricalLoss,  
        MNISTCategoryIndexToLabelMap, { 
           ValidationSet -> TrainingSet[[59001 ;; 60000]], 
-          MomentumDecay -> 0.9  }]
+          Momentum -> 0.9  }]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNMiniBatchTrainCategoricalModel/Out2.png)
 
