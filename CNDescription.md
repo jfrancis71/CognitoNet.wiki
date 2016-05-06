@@ -15,10 +15,16 @@ Note only one input is required for this function. It returns a description of t
 
 #Examples
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/RefCNDescriptionExample1.png)
+    <<CNNeuralCore.m
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
+    CNDescription[CurrentModel]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNDescription/Out1.png)
 
 
 Here, we are additionally giving the function an input example. It can use this input example to work out the number
 of neurons in each layer.
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/RefCNDescriptionExample2.png)
+    CNDescription[CurrentModel, TestImages[[1]]]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNDescription/Out2.png)
