@@ -19,4 +19,4 @@ This takes no arguments, and subsamples each filter layer in the input filter ba
     }, {SubsampleFilterBankToFilterBank}]
 
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/SubsampleFilterBankToFilterBank/Out1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Layers/SubSampleFilterBankToFilterBank/Out1.png)
