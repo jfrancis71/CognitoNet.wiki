@@ -27,6 +27,7 @@ It's a little slow. Let's add some momentum to this:
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNMiniBatchTrainCategoricalModel/Out2.png)
 
 Let's have a look at the classification accuracy on that validation set:
+
     CNCategoricalClassificationAccuracy[  
        TrainingSet[[59001 ;; 60000]],
        CurrentModel, MNISTCategoryIndexToLabelMap ] 
