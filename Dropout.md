@@ -11,7 +11,7 @@ This implements dropout. dims describes the shape of the layer to be dropped out
 #Example
 
     <<CNNeuralCore.m
-    CNReadModel["CIFAR10\\CIFAR10Net1"]
+    CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"];
 
     CNDescription[CurrentModel]
 
