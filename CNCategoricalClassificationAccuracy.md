@@ -7,7 +7,7 @@ This assumes the network produces a categorical type output (like MNIST) and ret
 #Examples
 
     <<CNNeuralCore.m
-    currentModel = CNRead["MNIST\\LeNet1"];
+    CurrentModel = CNReadModel["MNIST\\LeNet1"];
     In[75]:= CNCategoricalClassificationAccuracy[TestSet[[1 ;; 1000]], 
        CurrentModel, MNISTCategoryIndexToLabelMap]
 
