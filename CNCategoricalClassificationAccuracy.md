@@ -8,7 +8,7 @@ This assumes the network produces a categorical type output (like MNIST) and ret
 
     <<CNNeuralCore.m
     CurrentModel = CNReadModel["MNIST\\LeNet1"];
-    In[75]:= CNCategoricalClassificationAccuracy[TestSet[[1 ;; 1000]], 
+    CNCategoricalClassificationAccuracy[TestSet[[1 ;; 1000]], 
        CurrentModel, MNISTCategoryIndexToLabelMap]
 
     Out[75]= 0.98
