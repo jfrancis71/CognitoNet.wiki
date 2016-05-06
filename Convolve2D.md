@@ -10,4 +10,7 @@ This supports a single convolutional layer. bias is a scalar machine number, and
 
 The parameters for this layer are normally learnt in training. However we can imagine a network having learnt a Sobel vertical edge detector: (Note this Reverse should come out after retraining)
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Convolve2D/Example1.png)
+    CNForwardPropogate[ CNImportImage[ 
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Layers/Convolve2D/SmallSailBoat.jpg)
+
+    , 128], {Convolve2D[ 0, {{-1,0,1}, {-2,0,2}, {-1,0,1}} ]} ] // Image
