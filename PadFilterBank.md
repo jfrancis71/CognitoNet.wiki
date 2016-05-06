@@ -15,4 +15,4 @@ This applies padding of size padding to each side of each filter layer in the in
        }
     }, {PadFilterBank[2]}]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/PaddingFilterBank/Out1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Layers/PadFilterBank/Out1.png)
