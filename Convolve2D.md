@@ -14,3 +14,5 @@ The parameters for this layer are normally learnt in training. However we can im
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Layers/Convolve2D/SmallSailBoat.jpg)
 
     , 128], {Convolve2D[ 0, {{-1,0,1}, {-2,0,2}, {-1,0,1}} ]} ] // Image
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Layers/Convolve2D/Out1.jpg)
