@@ -26,6 +26,6 @@ Normally we would learn these kernels in a neural network training session. But 
        ConvolveFilterBankTo2D[0., {
           {{1}},
           {{1}}}]
-    }] // Reverse // Image
+    }] // Image
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/ConvolveFilterBankTo2D/Out2.png)
