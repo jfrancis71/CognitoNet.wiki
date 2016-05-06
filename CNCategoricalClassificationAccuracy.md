@@ -14,7 +14,7 @@ This assumes the network produces a categorical type output (like MNIST) and ret
     Out[75]= 0.98
 
 
-    In[7]:= CurrentModel = CNRead["CIFAR10\\CIFAR10Net1"]
+    In[7]:= CurrentModel = CNReadModel["CIFAR10\\CIFAR10Net1"]
 
     In[8]:= <<CIFAR10\\Data.m
 
