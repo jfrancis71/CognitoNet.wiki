@@ -23,6 +23,6 @@ This assumes the network produces a categorical type output (like MNIST) and ret
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNClassificationPerformance/TestSetOut.png)
 
     In[9]:= CNCategoricalClassificationAccuracy[TestSet[[1 ;; 1000]], 
-       CurrentModel, CIFAR10CategoryIndexToLabelMap]
+       CurrentModel, CIFAR10CategoryIndexToTxtLabelMap]
 
     Out[9]= 0.751
