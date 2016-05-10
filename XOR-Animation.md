@@ -21,13 +21,6 @@
           10],
        {PlotRange -> {0, 1}, ColorFunction -> (Blend[{Blue, Red}, #1] &)}]
 
-    VR[net_] := Function[{a, b}, Switch[b,
-       1, {},
-       2, {},
-       3, PlotNeuron[net, #[[2, All, 1]] &],
-       4, PlotNeuron[net, #[[2, All, 2]] &],
-       5, PlotNeuron[net, #[[4, All]] &]]]
-
 
     gr[net_] := Show[
        Graph[{i1, i2,
@@ -58,6 +51,11 @@
        }, {t, 600, 1199}];
 
     ListAnimate[movie]
+
+[YouTube XOR Animation](https://www.youtube.com/watch?v=53abgDkeo7I)
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Playpen/Graph Visualizations/XOROut.png)
+
 
 
 #Reference
