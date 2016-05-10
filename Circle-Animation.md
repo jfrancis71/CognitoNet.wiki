@@ -80,6 +80,8 @@
 
     ListAnimate[movie]
 
+[YouTube Circle Animation](https://www.youtube.com/watch?v=u2Nx7UkcCIc)
+
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Playpen/Graph Visualizations/CircleOut3.png)
 
 #Reference
