@@ -38,15 +38,15 @@
           Property[o, {VertexSize -> 1.2, 
              VertexShape -> PlotNeuron[net, #[[4, All]] &]}]},
        {
-    NNEdge[i1 -> h1, net[[1, 2, 1, 1]]], 
-    NNEdge[i1 -> h2, net[[1, 2, 2, 1]]], 
-    NNEdge[i2 -> h1, net[[1, 2, 1, 2]]], 
-    NNEdge[i2 -> h2, net[[1, 2, 2, 2]]], 
-    NNEdge[h1 -> o, net[[3, 2, 1]]],
-    NNEdge[h2 -> o, net[[3, 2, 2]]]},
+       NNEdge[i1 -> h1, net[[1, 2, 1, 1]]], 
+       NNEdge[i1 -> h2, net[[1, 2, 2, 1]]], 
+       NNEdge[i2 -> h1, net[[1, 2, 1, 2]]], 
+       NNEdge[i2 -> h2, net[[1, 2, 2, 2]]], 
+       NNEdge[h1 -> o, net[[3, 2, 1]]],
+       NNEdge[h2 -> o, net[[3, 2, 2]]]},
 
-    VertexCoordinates -> {{0, 1}, {0, -1}, {1, 1}, {1, -1}, {2, 0}}], 
-  ImageSize -> Large]
+       VertexCoordinates -> {{0, 1}, {0, -1}, {1, 1}, {1, -1}, {2, 0}}], 
+       ImageSize -> Large]
 
     movie = Table[{
     Show[ListDensityPlot[Table[0, {11}, {11}], ColorFunction -> (White &)],
