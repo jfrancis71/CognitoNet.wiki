@@ -58,3 +58,8 @@
        }, {t, 600, 1199}];
 
     ListAnimate[movie]
+
+
+#Reference
+
+This visualization was partly inspired by some work from the TensorFlow community, Daniel Smilkov and Shan Cater, [TensorFlow Playground](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.58490&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification)
