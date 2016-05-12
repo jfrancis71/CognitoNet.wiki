@@ -1,6 +1,6 @@
-#Cognito Layers
+#CognitoNet Layers
 
-Cognito Layers are data structures which are packaged and tagged with a head, eg:
+CognitoNet Layers are data structures which are packaged and tagged with a head, eg:
 ````
 MNISTLeNet1={
    Convolve2DToFilterBankInit[4,5],Tanh,
