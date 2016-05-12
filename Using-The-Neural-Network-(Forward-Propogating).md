@@ -17,7 +17,6 @@ This is a general principle for all the the layers. Every layer will be indexed 
 
 CIFAR-10 inputs look like an array of 100 * 3 * 32 * 32, where 100 would be the number of examples. There are 3 color channels, and the size of each input color channel is 32 * 32. Below TestImages is defined in the CIFAR10\\Data.m package and has 10,000 examples, but we just pass in the 207'th test image.
 
-Note that the 1st input to CNForwardPropogate is always a list of examples even if you are interested in only one image, in which case the 1st argument would be {example image}.
 
     <<CIFAR10\\Data.m
     <<CNNeuralCore.m
