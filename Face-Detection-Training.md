@@ -56,6 +56,8 @@ CNMiniBatchTrainModel[CurrentModel,
 
 #Reference
 
+[FaceScrub Database](http://vintage.winklerbros.net/facescrub.html)
+
 H.-W. Ng, S. Winkler.
 A data-driven approach to cleaning large face datasets.
 (http://vintage.winklerbros.net/Publications/icip2014a.pdf)
