@@ -53,3 +53,10 @@ CNMiniBatchTrainModel[CurrentModel,
    TrainingSet[[195001 ;; -1]], MomentumDecay -> 0.9, 
   MomentumType -> "Nesterov", 
   EpochMonitor :> CNCheckpoint["FaceDetection\\History\\FaceNet"]}]
+
+#Reference
+
+H.-W. Ng, S. Winkler.
+A data-driven approach to cleaning large face datasets.
+(http://vintage.winklerbros.net/Publications/icip2014a.pdf)
+Proc. IEEE International Conference on Image Processing (ICIP), Paris, France, Oct. 27-30, 2014.
