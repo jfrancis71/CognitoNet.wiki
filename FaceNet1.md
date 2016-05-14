@@ -48,6 +48,13 @@ My approach was divided into two phases, the first doing manual cleaning to the 
        TrainingSet[[195001 ;; -1]], MomentumDecay -> 0.9, MomentumType -> "Nesterov", 
        EpochMonitor :> CNCheckpoint["FaceDetection\\History\\FaceNet"]}]
 
+Neural network layer structure:
+
+    CNDescription[CurrentModel, trainingSet[[1, 1]]]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/FaceNet1/OutDescription.png)
+
+
 #Results
 
     CNCrossEntropyLoss[CurrentModel, trainingSet[[195001 ;; -1]]]
