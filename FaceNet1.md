@@ -63,9 +63,9 @@ Neural network layer structure:
 
     trainingSet[[195001 ;; -1]] // Length
 
-Let's look at the false negative rate (i.e. positives which are classified as negatives)
-
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/FaceNet1/Out2.png)
+
+Let's look at the false negative rate (i.e. positives which are classified as negatives)
 
     positives = 
        Select[trainingSet[[195001 ;; -1]], #[[2]] == 1 &]; Length[positives]
@@ -75,9 +75,9 @@ Let's look at the false negative rate (i.e. positives which are classified as ne
     Count[CNForwardPropogate[positives[[All, 1]], CurrentModel], 
        x_ /; x < .5]
 
-Let's look at the false positive rate (i.e. negatives which are classified as positives)
-
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/FaceNet1/Out4.png)
+
+Let's look at the false positive rate (i.e. negatives which are classified as positives)
 
     negatives = 
        Select[trainingSet[[195001 ;; -1]], #[[2]] == 0 &]; Length[negatives]
