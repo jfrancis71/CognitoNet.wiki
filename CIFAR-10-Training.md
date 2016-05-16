@@ -28,7 +28,7 @@ CIFAR-10 Training
        TrainingSet[[49001 ;; 50000]],
        CurrentModel,  CIFAR10CategoryIndexToLabelMap]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/CIFAR10/Out1.jpg)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/CIFAR10/Out1.png)
 
 This performance is about the same as other packages for a baseline performance. The state of the art is around 92-94%.
 Those systems utilize locally connected layers and also normalization contrast layers. Neither of which are currently in CognitoNet (although they should be fairly straightforward to add).
