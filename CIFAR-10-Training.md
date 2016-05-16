@@ -13,14 +13,32 @@ CIFAR-10 Training
        PadFilterBank[2],ConvolveFilterBankToFilterBankInit[32,64,5],Tanh,
        MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
        Adaptor3DTo1D[64,4,4],
+       DropoutLayer[{1024},.5],
        FullyConnected1DTo1DInit[64*4*4,10],
-    Softmax
+       Softmax
     };
 
-    CNMiniBatchCategoricalTrain[ trainingSet[[ 1;;49000 ]], CNClassificationLoss, ... ]
+    CNMiniBatchCategoricalTrain[ CIFARNet5, trainingSet[[ 1;;49000 ]], CNClassificationLoss, {
+       ValidationSet->trainingSet[[ 49001;;50000]], Momentum->0.9, MomentumType->"Nesterov",
+       EpochMonitor:>CNCheckpoint["CIFAR10\\CIFAR10Net1\\History" }]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/CIFAR10/Net6MBDropout.jpg)
 
-Compute output
+    CNCategoricalClassificationAccuracy[ 
+       TrainingSet[[49001 ;; 50000]],
+       CurrentModel,  CIFAR10CategoryIndexToLabelMap]
 
-This training session took a couple of days to run. It can be very useful to set the checkpoint to point onto a shared fileserver (or to use DropBox or Google Drive) to monitor the training session. 
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/CIFAR10/Out1.jpg)
+
+This performance is about the same as other packages for a baseline performance. The state of the art is around 92-94%.
+Those systems utilize locally connected layers and also normalization contrast layers. Neither of which are currently in CognitoNet (although they should be fairly straightforward to add).
+
+This training session took a couple of days to run. It can be very useful to set the checkpoint to point onto a shared fileserver (or to use DropBox or Google Drive) to monitor the training session.
+
+#Reference
+
+   Alex Krizhevsky
+
+   Ref: https://code.google.com/p/cuda-convnet/
+
+   https://code.google.com/p/cuda-convnet/source/browse/trunk/example-layers/layers-80sec.cfg
