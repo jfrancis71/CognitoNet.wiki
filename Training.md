@@ -4,6 +4,8 @@ Training functions support momentum, Nesterov momentum, and have checkpointing l
 
 [LeNet1](https://github.com/jfrancis71/CognitoNet/wiki/LeNet1)
 
+[CIFAR 10](https://github.com/jfrancis71/CognitoNet/wiki/CIFAR%2010)
+
 [FaceNet1](https://github.com/jfrancis71/CognitoNet/wiki/FaceNet1)
 
 [FaceNet2](https://github.com/jfrancis71/CognitoNet/wiki/FaceNet2)
