@@ -1,49 +1,19 @@
 
-#####NoEntryDetectorNet1
+Validation set consists of 10,226 positives and negatives each.
 
-Validation Cross Entropy Loss: .0167
+|Name|Cross Ent Loss|False Pos|False Neg|
+|----|--------------|---------|---------|
+|Detector 1|.0167   |37       |82       |
+|Detector 2|.0164   |26       |76       |
+|Detector 3|.0281   |74       |108       |
 
-False negative rate = 82/10226
+After prior adjustment from 0.5 to (1/301)
 
-False positive rate = 37/10226
-
-PostAdj
-
-   False negative rate = 1178/10226
-
-   False positive rate = 3/10226
-
-
-#####NoEntryDetector2
-
-Validation Cross Entropy Loss: .0164
-
-False negative rate = 76/10226
-
-False positive rate = 26/10226
-
-PostAdj
-
-   False negative rate = 958/10226
-
-   False positive rate = 2/10226
-
-
-#####NoEntryDetector3
-
-Validation Cross Entropy Loss: .0281
-
-False negative rate = 108/10226
-
-False positive rate = 74/10226
-
-PostAdj
-
-   False negative rate = 1781/10226
-
-   False positive rate = 2/10226
-
-
+|Name|False Pos|False Neg|
+|----|---------|---------|
+|Detector 1|3       |1178       |
+|Detector 2|2       |958        |
+|Detector 3|2       |1781       |
 
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Descriptions.png)
