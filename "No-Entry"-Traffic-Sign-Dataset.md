@@ -4,7 +4,7 @@ The typical process was to try and get 3 short video sequences (of about 1 secon
 
 To provide localization so that we can extract the patches just around the sign, I utilized some very advanced technology, consisting of a piece of cardboard with a hole in it, and a rubber band:
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/No Entry/camera.jpg)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/No%20Entry/camera.JPG)
 
 The video should be aligned so that the traffic sign aligns and fills the hole in the cardboard.
 
