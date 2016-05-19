@@ -65,3 +65,9 @@ We can use this 1024-space to connect images together. We can define two images 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/8.1.Out7.png)
 
 Notice it looks as if many of the images are clustering in a semantic sense. Look at the two trucks in the middle top, one red and the other yellow. Notice they are connected even though the images have little in the way of color similarity.
+
+#Reference
+
+ImageNet Classification with Deep Convolutional Neural Networks, 
+Krizhevsky, Sutskever, Hinton. See Section 6.
+(https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
