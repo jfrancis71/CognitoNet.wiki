@@ -22,16 +22,20 @@ Mean Det is the detector formed by taking the mean of the 3 detector probabiliti
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Descriptions.png)
 
 
-Noentry sign on traffic scenes without no entry signs:
+Noentry sign on traffic scenes without no entry signs: (ie false positive rate on street scenes)
 
 Detector1: 2
+
 Detector2: 6
+
 Detector3: 3
 
 
-Strategy take mean of probabilities. Then apply the rescaler.
+Let's try taking the mean of the output of these 3 detectors. Then apply probability rescaling:
 
 False negatives: 1736/10226
+
 False positives: 0/10226
 
-Localization strategy, detect using detector2 as it has lowest false negative rate. Then filter by using mean of the other 3 detectors and passing that mean through the prior adjuster.
+This was the detector used in:
+[YouTube](https://www.youtube.com/watch?v=fz5h-RDwTTs)
