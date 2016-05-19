@@ -28,3 +28,5 @@ Example neural nets include:
  - Self Driving Robot (Lego EV3)
 
    YouTube Video Demonstation: <https://www.youtube.com/watch?v=DCad82UdDFA> 
+
+ - ["No Entry" Sign Localization](https://www.youtube.com/watch?v=fz5h-RDwTTs)
