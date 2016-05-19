@@ -24,9 +24,11 @@ Example neural nets include:
  - [CIFAR-10](https://github.com/jfrancis71/CognitoNet/wiki/CIFAR-10-Example)
  - [FaceNet](https://github.com/jfrancis71/CognitoNet/wiki/Face-Detection) (Face and gender recognition)
  
-    YouTube Video Demonstation: <https://www.youtube.com/watch?v=TdRtUnSppB0>
+    YouTube Video Demonstration: <https://www.youtube.com/watch?v=TdRtUnSppB0>
  - Self Driving Robot (Lego EV3)
 
-   YouTube Video Demonstation: <https://www.youtube.com/watch?v=DCad82UdDFA> 
+   YouTube Video Demonstration: <https://www.youtube.com/watch?v=DCad82UdDFA> 
 
- - ["No Entry" Sign Localization](https://www.youtube.com/watch?v=fz5h-RDwTTs)
+ - "No Entry" Sign Localization
+
+   YouTube Video Demonstration: <https://www.youtube.com/watch?v=fz5h-RDwTTs> 
