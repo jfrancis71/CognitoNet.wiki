@@ -5,22 +5,22 @@ CIFAR-10 Training
     <<CIFAR10\\Data.m
 
     SeedRandom[1234];
-    CIFARNet5={
+    CIFARNet1={
        PadFilterBank[2],ConvolveFilterBankToFilterBankInit[3,32,5],Tanh,
        MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
        PadFilterBank[2],ConvolveFilterBankToFilterBankInit[32,32,5],Tanh,
        MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
        PadFilterBank[2],ConvolveFilterBankToFilterBankInit[32,64,5],Tanh,
        MaxConvolveFilterBankToFilterBank,SubsampleFilterBankToFilterBank,
-       Adaptor3DTo1D[64,4,4],
+       AdaptorFilterBankTo1D[64,4,4],
        DropoutLayer[{1024},.5],
        FullyConnected1DTo1DInit[64*4*4,10],
        Softmax
     };
 
-    CNMiniBatchCategoricalTrain[ CIFARNet5, trainingSet[[ 1;;49000 ]], CNClassificationLoss, {
-       ValidationSet->trainingSet[[ 49001;;50000]], Momentum->0.9, MomentumType->"Nesterov",
-       EpochMonitor:>CNCheckpoint["CIFAR10\\CIFAR10Net1\\History" }]
+    CNMiniBatchCategoricalTrain[ CIFARNet1, TrainingSet[[ 1;;49000 ]], CNCategoricalLoss, {
+       ValidationSet->TrainingSet[[ 49001;;50000]], Momentum->0.9, MomentumType->"Nesterov",
+       EpochMonitor:>CNCheckpoint["CIFAR10\\CIFAR10Net1\\History"] }]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/CIFAR10/Net6MBDropout.jpg)
 
