@@ -18,7 +18,8 @@ CIFAR-10 Training
        Softmax
     };
 
-    CNMiniBatchTrainCategoricalModel[ CIFARNet1, TrainingSet[[ 1;;49000 ]], CNCategoricalLoss, {
+    CNMiniBatchTrainCategoricalModel[ CIFARNet1, TrainingSet[[ 1;;49000 ]], CNCategoricalLoss,
+       CIFAR10CategoryIndexToLabelMap, {
        ValidationSet->TrainingSet[[ 49001;;50000]], Momentum->0.9, MomentumType->"Nesterov",
        EpochMonitor:>CNCheckpoint["CIFAR10\\CIFAR10Net1\\History"] }]
 
