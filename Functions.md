@@ -1,5 +1,7 @@
 #Functions
 
+[CNCheckGrad](https://github.com/jfrancis71/CognitoNet/wiki/CNChecnGrad)
+
 [CNClassifyCategoricalModel](https://github.com/jfrancis71/CognitoNet/wiki/CNClassifyCategoricalModel)
 
 [CNCategoricalClassificationAccuracy](https://github.com/jfrancis71/CognitoNet/wiki/CNCategoricalClassificationAccuracy)
