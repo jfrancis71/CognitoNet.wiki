@@ -1,6 +1,6 @@
 #Functions
 
-[CNCheckGrad](https://github.com/jfrancis71/CognitoNet/wiki/CNChecnGrad)
+[CNCheckGrad](https://github.com/jfrancis71/CognitoNet/wiki/CNCheckGrad)
 
 [CNClassifyCategoricalModel](https://github.com/jfrancis71/CognitoNet/wiki/CNClassifyCategoricalModel)
 
