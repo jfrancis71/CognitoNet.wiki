@@ -2,6 +2,8 @@ The procedure of attempting to gather a large scale dataset of tens of thousands
 
 The typical process was to try and get 3 short video sequences (of about 1 second or so) from each "No Entry" traffic sign taken from different angles. The frames (within a video sequence) are not independent so this dataset is inferior to a dataset using completely independent images, however, it was the most practical solution.
 
+Gathering sufficient data is of course a major challenge, however it is worth noting that it is the positive examples which are expensive to obtain. We have an abundance of negative examples cheaply available. Just point the camera in any direction (without a no entry sign) and film, and unlimited negative examples can be obtained.
+
 To provide localization so that we can extract the patches just around the sign, I utilized some very advanced technology, consisting of a piece of cardboard with a hole in it, and a rubber band:
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/No%20Entry/camera.JPG)
