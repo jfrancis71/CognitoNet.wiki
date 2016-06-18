@@ -8,7 +8,7 @@ To provide localization so that we can extract the patches just around the sign,
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/No%20Entry/camera.JPG)
 
-The video should be aligned so that the traffic sign aligns and fills the hole in the cardboard.
+The video should be aligned so that the traffic sign aligns and fills the hole in the cardboard. More specifically, the height should fill the hole. That implies at an angle the width of the sign may be smaller.
 
 The videos are then downsampled to an image of width 256 for easier processing. Each video is then placed into one of four folders:
    Training\Positives (261)
