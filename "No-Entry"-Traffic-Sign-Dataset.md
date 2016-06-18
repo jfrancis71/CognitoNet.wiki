@@ -15,3 +15,12 @@ The videos are then downsampled to an image of width 256 for easier processing. 
    Validation\Negatives (24)
 
 A 64x64 patch is then extracted from each of these videos and organised into a separate training and validation dataset. The training dataset consists of all the patches from Training\Positives along with an equal number from the Training\Negatives folder, so the dataset is balanced, ie has an equal number of positive and negative examples. This dataset is then randomly shuffled. The validation set is processed in the same way. Both datasets are stored in the data folder as .mx files to enable fast and repeatable retrieval.
+
+    trainingPositives[[1 ;; 3, 1 ;; 5]]
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/examplesTrainingPositives.png)
+
+Note the above is the output from pulling the video sequences off the disk, it retains the video/frame structure. After being grouping into the training data set, the video structure is lost, it is just a randomly shuffled set of labelled positive and negative examples.
+
+The training set contains 33,260 examples in total divided equally into positive and negative examples. The validation set contains 3,296 examples in total.
+
+Note that after training a basic neural net it is sensible to run it over the training and validation set, particularly the positive examples looking for any errors in the training set. There are likely to be some so it is worth doing, and these videos should be deleted and the training and validation sets should be rebuilt.
