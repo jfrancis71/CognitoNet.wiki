@@ -1,0 +1,61 @@
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Descriptions2.png)
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/History2.png)
+
+
+TrainingHistory
+
+{0.694288, 0.617078, 0.539294, 0.490696, 0.274506, 0.0690009, 
+0.020632, 0.0101439, 0.0052827, 0.00293824}
+
+ValidationHistory
+
+{0.694965, 0.672333, 0.611356, 0.584956, 0.485099, 0.117731, 
+0.0331229, 0.02764, 0.0266281, 0.028231}
+
+
+Analyse the false negative and false positive rate respectively:
+
+    fd1 = CNForwardPropogate[Flatten[validationPositives][[1 ;; -1]], 
+      models[[-2]]];
+
+    fd2 = CNForwardPropogate[Flatten[validationNegatives][[1 ;; -1]], 
+       models[[-2]]];
+
+    Count[CNPriorAdjustment[0.5, 1/300, fd1], x_ /; x > .5]/Length[fd1] // N
+
+0.897341
+
+    1/(Count[CNPriorAdjustment[0.5, 1/300, fd2], x_ /; x > .5]/
+       Length[fd2]) // N
+
+32564.
+
+We will be using this for localization, not for detection, so we need to replace the LogSumExp layer with the Max1D layer and verify statistics for this net.
+
+    lognet = ReplacePart[models[[-2]], 13 -> Max1D];
+
+    lfd1 = CNForwardPropogate[Flatten[validationPositives][[1 ;; -1]], 
+      lognet];
+
+    lfd2 = CNForwardPropogate[Flatten[validationNegatives][[1 ;; -1]], 
+       lognet];
+
+    Count[CNPriorAdjustment[0.5, 1/300, lfd1], x_ /; x > .5]/
+       Length[lfd1] // N
+
+0.880175
+
+    1/(Count[CNPriorAdjustment[0.5, 1/300, lfd2], x_ /; x > .5]/
+       Length[lfd2]) // N
+
+32564.
+
+An image of width 160 has approximately 1400 scale/location detectors, so at this false positive rate we would expect a false positive about every 20 frames. Our detection rate is about 88%.
+
+    Extract[validationNegatives // Flatten, 
+       Position[CNPriorAdjustment[0.5, 1/300, fd2], x_ /; x > .5]]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/ExampleFalsePositives.png)
+
+
