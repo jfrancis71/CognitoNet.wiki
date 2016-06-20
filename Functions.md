@@ -8,6 +8,8 @@
 
 [CNDescription](https://github.com/jfrancis71/CognitoNet/wiki/CNDescription)
 
+[CNDream](https://github.com/jfrancis71/CognitoNet/wiki/CNDream)
+
 [CNForwardPropogate](https://github.com/jfrancis71/CognitoNet/wiki/CNForwardPropogate)
 
 [CNGradientDescent](https://github.com/jfrancis71/CognitoNet/wiki/CNGradientDescent)
