@@ -59,3 +59,22 @@ An image of width 160 has approximately 1400 scale/location detectors, so at thi
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/ExampleFalsePositives.png)
 
 
+Let's explore the scale invariance of the detector:
+
+    CNPriorAdjustment[0.5, 1/300, 
+       Table[CNLogisticFn[
+       Max[CNForwardPropogate[
+       ImageResize[ImagePad[validationSet[[6, 1]], a], 64], 
+       model[[1 ;; 11]]]]], {a, -6, +6}]]
+
+    13/64 // N
+0.203125
+
+    CNPriorAdjustment[0.5, 1/300, 
+       Table[CNLogisticFn[
+       Max[CNForwardPropogate[
+       ImageResize[ImagePad[validationSet[[6, 1]], a], 64], 
+       model[[1 ;; 11]]]]], {a, -6, +6}]] // ListPlot
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/ScaleInvariance.png)
+
+This seems fairly invariant over a scale of +10 to -10% which we will need when downsampling the image to recognise objects at different scales.
