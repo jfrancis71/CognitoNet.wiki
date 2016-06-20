@@ -95,3 +95,11 @@ Let's explore the scale invariance of the detector:
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/ScaleInvariance.png)
 
 This seems fairly invariant over a scale of +10 to -10% which we will need when downsampling the image to recognise objects at different scales.
+
+Now turning to rotational invariance:
+
+    Map[{#, CNPriorAdjustment[0.5, 1/300, 
+       CNLogisticFn[Max[CNForwardPropogate[#, model[[1 ;; 11]]]]]]} &, 
+       Table[ImageRotate[validationSet[[6, 1]], a], {a, -.4, +.4, .1}]]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/RotationInvariance.png)
