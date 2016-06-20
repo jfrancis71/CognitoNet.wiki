@@ -58,6 +58,23 @@ An image of width 160 has approximately 1400 scale/location detectors, so at thi
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/ExampleFalsePositives.png)
 
+Let's explore the invariances of our detector using one of our validation examples:
+
+    validationSet[[6, 1]]
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/Example6.png)
+
+Let's explore the translation invariance of the detector.
+
+    ListPlot3D[
+       CNPriorAdjustment[0.5, 1/300, 
+       Table[CNLogisticFn[
+       Max[CNForwardPropogate[
+       ImagePad[validationSet[[6, 1]], {{y, 0}, {0, x}}], 
+       model[[1 ;; 11]]]]], {y, -4, +4, .5}, {x, -4, +4, .5}]]]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/TranslationInvariance.png)
+
+This is exhibiting reasonable translation invariance, it covers 8 pixels, and shouldn't need to be larger than that as it will be picked up by the next output cell in the output of the convolutional network.
 
 Let's explore the scale invariance of the detector:
 
