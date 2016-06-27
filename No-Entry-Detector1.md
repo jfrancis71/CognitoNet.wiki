@@ -17,9 +17,6 @@ ValidationHistory
 0.0225343, 0.015574, 0.0129276, 0.0102818, 0.00937207, 0.0107178, 
 0.0156637, 0.0254487}
 
-We are taking model as the 4'th from the end, ie with cross entropy .00937207
-which is "NoEntryNet2016-06-20 14" in history list.
-
 
     t = Table[
        ps = CNForwardPropogate[flP, models[[m]]];
