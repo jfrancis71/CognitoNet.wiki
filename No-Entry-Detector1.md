@@ -54,3 +54,23 @@ Count[CNPriorAdjustment[0.5, 1/300, lfd1], x_ /; x > .5]/
 
 3427.79
 
+
+
+
+
+
+    t = Table[
+       ps = CNForwardPropogate[flP, models[[m]]];
+       ns = CNForwardPropogate[flN, models[[m]]];
+       {
+        Mean[-Log[ps]], Mean[-Log[1 - ns]],
+        Count[ps, x_ /; x > .5]/Length[ps],
+        Count[ns, x_ /; x > .5],
+        Count[CNPriorAdjustment[0.5, 1/300, ps], x_ /; x > .5]/Length[ps],
+        Count[CNPriorAdjustment[0.5, 1/300, ns], x_ /; x > .5]
+        }, {m, 1, Length[models]}]) // AbsoluteTiming
+
+    t // MatrixForm // N
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector1/LogSumAnalysis.png)
+
+Detector1 is taken from the 9'th model in this list.
