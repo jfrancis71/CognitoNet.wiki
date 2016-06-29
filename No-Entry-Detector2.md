@@ -31,6 +31,20 @@ Analyse the false negative and false positive rate respectively:
 
 32564.
 
+    (t = Table[
+       ps = CNForwardPropogate[flP, models[[m]]];
+       ns = CNForwardPropogate[flN, models[[m]]];
+       {
+        Mean[-Log[ps]], Mean[-Log[1 - ns]],
+        Count[ps, x_ /; x > .5]/Length[ps],
+        Count[ns, x_ /; x > .5],
+        Count[CNPriorAdjustment[0.5, 1/300, ps], x_ /; x > .5]/Length[ps],
+        Count[CNPriorAdjustment[0.5, 1/300, ns], x_ /; x > .5]
+       }, {m, 1, Length[models]}]) // AbsoluteTiming
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/LogSumAnalysis.png)
+
+
 We will be using this for localization, not for detection, so we need to replace the LogSumExp layer with the Max1D layer and verify statistics for this net.
 
     lognet = ReplacePart[models[[-2]], 13 -> Max1D];
@@ -50,6 +64,21 @@ We will be using this for localization, not for detection, so we need to replace
        Length[lfd2]) // N
 
 32564.
+
+maxmodels = Map[ReplacePart[#, 13 -> Max1D] &, models];
+
+    (mt = Table[
+       ps = CNForwardPropogate[flP, maxmodels[[m]]];
+       ns = CNForwardPropogate[flN, maxmodels[[m]]];
+       {
+        Mean[-Log[ps]], Mean[-Log[1 - ns]],
+        Count[ps, x_ /; x > .5]/Length[ps],
+        Count[ns, x_ /; x > .5],
+        Count[CNPriorAdjustment[0.5, 1/300, ps], x_ /; x > .5]/Length[ps],
+        Count[CNPriorAdjustment[0.5, 1/300, ns], x_ /; x > .5]
+        }, {m, 1, Length[models]}]) // AbsoluteTiming
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/MaxAnalysis.png)
 
 An image of width 160 has approximately 1400 scale/location detectors, so at this false positive rate we would expect a false positive about every 20 frames. Our detection rate is about 88%.
 
