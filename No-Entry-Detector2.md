@@ -14,23 +14,6 @@ ValidationHistory
 0.0331229, 0.02764, 0.0266281, 0.028231}
 
 
-Analyse the false negative and false positive rate respectively:
-
-    fd1 = CNForwardPropogate[Flatten[validationPositives][[1 ;; -1]], 
-      models[[-2]]];
-
-    fd2 = CNForwardPropogate[Flatten[validationNegatives][[1 ;; -1]], 
-       models[[-2]]];
-
-    Count[CNPriorAdjustment[0.5, 1/300, fd1], x_ /; x > .5]/Length[fd1] // N
-
-0.897341
-
-    1/(Count[CNPriorAdjustment[0.5, 1/300, fd2], x_ /; x > .5]/
-       Length[fd2]) // N
-
-32564.
-
     (t = Table[
        ps = CNForwardPropogate[flP, models[[m]]];
        ns = CNForwardPropogate[flN, models[[m]]];
@@ -47,25 +30,7 @@ Analyse the false negative and false positive rate respectively:
 
 We will be using this for localization, not for detection, so we need to replace the LogSumExp layer with the Max1D layer and verify statistics for this net.
 
-    lognet = ReplacePart[models[[-2]], 13 -> Max1D];
-
-    lfd1 = CNForwardPropogate[Flatten[validationPositives][[1 ;; -1]], 
-      lognet];
-
-    lfd2 = CNForwardPropogate[Flatten[validationNegatives][[1 ;; -1]], 
-       lognet];
-
-    Count[CNPriorAdjustment[0.5, 1/300, lfd1], x_ /; x > .5]/
-       Length[lfd1] // N
-
-0.880175
-
-    1/(Count[CNPriorAdjustment[0.5, 1/300, lfd2], x_ /; x > .5]/
-       Length[lfd2]) // N
-
-32564.
-
-maxmodels = Map[ReplacePart[#, 13 -> Max1D] &, models];
+    maxmodels = Map[ReplacePart[#, 13 -> Max1D] &, models];
 
     (mt = Table[
        ps = CNForwardPropogate[flP, maxmodels[[m]]];
@@ -79,6 +44,8 @@ maxmodels = Map[ReplacePart[#, 13 -> Max1D] &, models];
         }, {m, 1, Length[models]}]) // AbsoluteTiming
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector2/MaxAnalysis.png)
+
+Detector2 is set as the 5'th model in the above sequence.
 
 An image of width 160 has approximately 1400 scale/location detectors, so at this false positive rate we would expect a false positive about every 20 frames. Our detection rate is about 88%.
 
