@@ -6,6 +6,8 @@ CNObjectLocalization[ image, model ]
 
     <<CNGPULayers.m
 
+    <<CNObjectLocalization.m
+
     CNGPUInitialize[]
 
     model = CNReadModel["NoEntry5//Detector1"];
