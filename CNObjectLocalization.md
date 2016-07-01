@@ -10,4 +10,4 @@ CNObjectLocalization[ image, model ]
 
     model = CNReadModel["NoEntry5//Detector1"];
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/CNObjectLocalization/Demo1.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Reference/Functions/CNObjectLocalization/Demo1.png)
