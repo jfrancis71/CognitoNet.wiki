@@ -16,6 +16,19 @@ The videos are then downsampled to an image of width 256 for easier processing. 
    Validation\Positives (39)
    Validation\Negatives (24)
 
+
+    <<CNNeuralCore.m
+
+    filenames = 
+       FileNames[
+          "C:\\Users\\julian\\ImageDataSets\\NoEntrySigns4\\Raw\\*"];
+
+    Map[Export[
+       "C:\\Users\\julian\\ImageDataSets\\NoEntrySigns4\\Downsampled\\" <>
+          FileBaseName[#] <> ".avi", CNImportMovie[#, 256]] &, filenames];
+
+
+
 A 64x64 patch is then extracted from each of these videos and organised into a separate training and validation dataset. The training dataset consists of all the patches from Training\Positives along with an equal number from the Training\Negatives folder, so the dataset is balanced, ie has an equal number of positive and negative examples. This dataset is then randomly shuffled. The validation set is processed in the same way. Both datasets are stored in the data folder as .mx files to enable fast and repeatable retrieval.
 
     trainingPositives[[1 ;; 3, 1 ;; 5]]
