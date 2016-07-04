@@ -18,3 +18,5 @@ ValidationHistory
 0.02527, 0.0110362, 0.00878447, 0.0127721, 0.00378585, 0.0027135, \
 0.00497323}
 
+LogSum Analysis: (see detectors 1 and 2)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector3/LogSumAnalysis.png)
