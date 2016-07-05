@@ -19,4 +19,9 @@ ValidationHistory
 0.00497323}
 
 LogSum Analysis: (see detectors 1 and 2)
+
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector3/LogSumAnalysis.png)
+
+Max Analysis: (see detectors 1 and 2)
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector3/MaxAnalysis.png)
