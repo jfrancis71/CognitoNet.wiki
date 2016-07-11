@@ -9,7 +9,7 @@ This is a bit like the Google Deep Dream engine. It enables you to ask what inpu
 #Example
 
     model = CNReadModel["NoEntry5\\Detector2"];
-    Monitor[Dream[
+    Monitor[CNDream[
        ReplacePart[CNConvertGPUToCPU[model], 12 -> Adaptor2DTo1D[1]],
        {32, 32}, {13}, StepSize -> .01], 
        Show[updateStep[[1]] // Image, ImageSize -> Medium]]
