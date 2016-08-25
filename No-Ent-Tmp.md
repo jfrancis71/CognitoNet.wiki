@@ -6,3 +6,14 @@ To make analysis tractable we will adopt the following methodology. We will assu
 
 ##Results
 
+|Name|Cross Ent Loss
+|----|--------------
+|Detector 1|.0234
+|Detector 2|.0091   
+|Detector 3|.0082  
+
+On this basis we will select Detector 3 as the winning detector.
+
+A threshold setting of .997 achieves 89% recognition rate on the validation set with 1 false positive out of 2971 negatives. In addition this was also tested on a larger version of the negatives database and achieved 4 false negatives out of 73,768.
+
+The horizontal image with a width of 320 has 6273 recognition sub windows, so we would expect an error rate/frame of 0.34 or 1 in every 3 frames.
