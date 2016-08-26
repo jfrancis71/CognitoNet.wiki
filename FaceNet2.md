@@ -8,7 +8,6 @@ This used a very similar network to FaceNet1, but we remove the padding from the
        MaxPoolingFilterBankToFilterBank,
        ConvolveFilterBankToFilterBankInit[32, 64, 5],
        Tanh,
-       MaxPoolingFilterBankToFilterBank,
        AdaptorFilterBankTo1D[64, 1, 1],
        FullyConnected1DToScalarInit[64 * 1 * 1],
        Logistic};
