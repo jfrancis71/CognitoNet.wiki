@@ -11,11 +11,13 @@ To provide localization so that we can extract the patches just around the sign,
 The video should be aligned so that the traffic sign aligns and fills the hole in the cardboard. More specifically, the height should fill the hole. That implies at an angle the width of the sign may be smaller.
 
 The videos are then downsampled to an image of width 256 for easier processing. Each video is then placed into one of four folders:
+
    Training\Positives (259)
    Training\Negatives (32)
    Validation\Positives (39)
    Validation\Negatives (24)
 
+The numbers in brackets indicates the number of movie shots in that section, i.e. there were 259 movie shots for Training Positives.
 
     <<CNNeuralCore.m
 
@@ -36,6 +38,6 @@ A 64x64 patch is then extracted from each of these videos and organised into a s
 
 Note the above is the output from pulling the video sequences off the disk, it retains the video/frame structure. After being grouping into the training data set, the video structure is lost, it is just a randomly shuffled set of labelled positive and negative examples.
 
-The training set contains 33,134 examples in total divided equally into positive and negative examples. The validation set contains 5942 examples in total.
+The training set contains 33,134 examples in total divided equally into positive and negative examples. The validation set contains 5,942 examples in total.
 
 Note that after training a basic neural net it is sensible to run it over the training and validation set, particularly the positive examples looking for any errors in the training set. There are likely to be some so it is worth doing, and these videos should be deleted and the training and validation sets should be rebuilt.
