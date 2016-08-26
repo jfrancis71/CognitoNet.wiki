@@ -18,6 +18,8 @@ A threshold setting of .997 achieves 89% recognition rate on the validation set 
 
 The horizontal image with a width of 320 has 6273 recognition sub windows, so we would expect an error rate/frame of 0.34 or 1 in every 3 frames.
 
+See [Invariances](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Invariances) page to discover learned invariances.
+
 ##Conclusion
 
 The system works well enough to provide a convincing demonstration. It is probably not quite up to industrial strength standard which would presumably require more data.
