@@ -17,3 +17,11 @@ On this basis we will select Detector 3 as the winning detector.
 A threshold setting of .997 achieves 89% recognition rate on the validation set with 1 false positive out of 2971 negatives. In addition this was also tested on a larger version of the negatives database and achieved 4 false negatives out of 73,768.
 
 The horizontal image with a width of 320 has 6273 recognition sub windows, so we would expect an error rate/frame of 0.34 or 1 in every 3 frames.
+
+##Conclusion
+
+The system works well enough to provide a convincing demonstration. It is probably not quite up to industrial strength standard which would presumably require more data.
+
+The technique of using video as the training set appears quite successful. Incidentally in a different experiment, synthetic data was generated to provide translation and scale invariances. However this did not improve performance, presumably because it was already learning this through the video sequences.
+
+It is the availability of data as opposed to compute power/memory which seems to be the limiting factor.
