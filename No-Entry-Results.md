@@ -26,4 +26,10 @@ The system works well enough to provide a convincing demonstration. It is probab
 
 The technique of using video as the training set appears quite successful. Incidentally in a different experiment, synthetic data was generated to provide translation and scale invariances. However this did not improve performance, presumably because it was already learning this through the video sequences.
 
+These experiments seem to validate the approach of enclosing our 32 x 32 patch inside a 64 x 64 patch. This was done because in practice it is very difficult to ensure that the object is always entirely enclosed within the extraction window, and this technique gives us a little robustness to this error.
+
 It is the availability of data as opposed to compute power/memory which seems to be the limiting factor.
+
+##Other Experiments
+
+I also tried to use the Logistic function which performed poorly with very slow convergence. The ReLU function bizarrely gave poor performance and very different results between the training and validation sets. Additionally I tried a softer version of the Max pooling function, this failed as on initialisation many inputs to this Max layer are similar, but on backpropogation this gives rise to a very small gradient, making training ineffective.
