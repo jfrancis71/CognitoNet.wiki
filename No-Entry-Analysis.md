@@ -31,3 +31,17 @@ Here we are going to look at the penultimate layer of the neural net for positiv
 
 
 So, note the 1st column is just the actual weights in that layer, then the next 50 columns are the activation neutrons for 50 positive examples, followed by 50 negative examples.
+
+It seems that there is some redundancy in what each neuron is coding for.
+
+
+Here is a visualisation of layer 8 in this network:
+
+    Table[Monitor[
+       CNDream[ReplacePart[model, 13 -> Adaptor2DTo1D[1]], {32, 32}, {8, t,
+       3, 3}, {Momentum -> 0.9, StepSize -> .01, MaxIterations -> 50}], 
+       Show[updateStep[[1]] // Image, ImageSize -> Medium]]; 
+       Show[updateStep[[1]] // Image, ImageSize -> Small], {t, 1, 16}]
+
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/AnalysisLayer8.png)
