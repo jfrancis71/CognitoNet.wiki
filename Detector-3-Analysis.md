@@ -21,7 +21,7 @@ Here we are going to look at the penultimate layer of the neural net for positiv
         CNForwardPropogate[neg[[1 ;; 20]], model[[1 ;; 12]]]]}];
 
     outp = Join[{model[[12, 2, All, 1, 1]]}, outputPosNeurons, 
-   outputNegNeurons];
+       outputNegNeurons];
 
     ArrayPlot[outp // Transpose, 
        ColorFunction -> (Blend[{Red, Black, Blue}, (# + 1)/2] &), 
