@@ -63,3 +63,10 @@ so we are appending a layer which just negates the neuron activity.
     {Table[r, {r, 1, 16}], minF, maxF} // Transpose
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/AnalysisLayer8.png)
+
+
+Let's have a look at the distribution of weights:
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/WeightDistributions.png)
+
+The weight distribution looks distinctly non gaussian.
