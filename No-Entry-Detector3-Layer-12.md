@@ -25,7 +25,7 @@ Here we are going to look at the penultimate layer of the neural net for positiv
        ColorFunction -> (Blend[{Red, Black, Blue}, (# + 1)/2] &), 
        ColorFunctionScaling -> False]
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector3/Analysis.png)
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector3/AnalysisLayer12.png)
 
 
 So, note the 1st column is just the actual weights in that layer, then the next 50 columns are the activation neutrons for 50 positive examples, followed by 50 negative examples.
