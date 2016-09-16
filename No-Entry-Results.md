@@ -8,6 +8,7 @@ To make analysis tractable we will adopt the following methodology. We will assu
 
 |Name|Cross Ent Loss
 |----|--------------
+|[Detector Linear](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-DetectorLinear)|.4408
 |[Detector 1](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Detector1)|.0234
 |[Detector 2](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Detector2)|.0091   
 |[Detector 3](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Detector3)|.0082  
