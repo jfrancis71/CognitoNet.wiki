@@ -21,9 +21,7 @@ Here we are going to look at the penultimate layer of the neural net for positiv
     outp = Join[{model[[12, 2, All, 1, 1]]}, outputPosNeurons, 
        outputNegNeurons];
 
-    ArrayPlot[outp // Transpose, 
-       ColorFunction -> (Blend[{Red, Black, Blue}, (# + 1)/2] &), 
-       ColorFunctionScaling -> False]
+    CNHeatMap[outp // Transpose]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/NoEntry/Detector3/AnalysisLayer12.png)
 
