@@ -11,3 +11,5 @@ Training functions support momentum, Nesterov momentum, and have checkpointing l
 [FaceNet2](https://github.com/jfrancis71/CognitoNet/wiki/FaceNet2)
 
 [No Entry Sign](https://github.com/jfrancis71/CognitoNet/wiki/%22No-entry%22-Traffic-Sign-Training)
+
+[Preliminary discussion on Regularizers](https://github.com/jfrancis71/CognitoNet/wiki/Regularizers)
