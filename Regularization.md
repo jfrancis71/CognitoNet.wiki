@@ -2,9 +2,9 @@ Package supports L1W and L2W regularization, the W refers to regularizing on the
 
 Motivations for sparsification:
 
-1) Regularisation (accuracy performance)
-2) Interpretability
-3) Run time efficiency (speed)
+* Regularisation (accuracy performance)
+* Interpretability
+* Run time efficiency (speed)
 
 
 Both L1W and L2W encourage smaller weights to be used. They arise as a result of modelling a Laplace and Gaussian prior over the weights respectively.
