@@ -25,7 +25,7 @@ See [Invariances](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Invaria
 
 The system works well enough to provide a convincing demonstration. It is probably not quite up to industrial strength standard which would presumably require more data.
 
-The technique of using video as the training set appears quite successful. Incidentally in a different experiment, synthetic data was generated to provide translation and scale invariances. However this did not improve performance, presumably because it was already learning this through the video sequences.
+The technique of using video as the training set appears quite successful. Incidentally in a different experiment, synthetic data was generated to provide translation and scale invariances. However this did not improve performance, presumably because it was already learning this through the video sequences. Incidentally, the use of video data may be better. The reason being is that although it is fairly easy to model synthetic translations by several pixels, modelling sub pixel translations is more subtle.
 
 These experiments seem to validate the approach of enclosing our 32 x 32 patch inside a 64 x 64 patch. This was done because in practice it is very difficult to ensure that the object is always entirely enclosed within the extraction window, and this technique gives us a little robustness to this error.
 
