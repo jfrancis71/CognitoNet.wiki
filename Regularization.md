@@ -29,3 +29,8 @@ A decorrelation regularizer on the activities could be interesting. Pros are if 
 Discussion by Cogswell et al:
 
 [Discussion paper on decorrelation as a regularizer](https://arxiv.org/pdf/1511.06068.pdf)
+
+
+Experimental Results on the Traffic sign problem:
+
+L1W .0005 minimum validation error .0113 No underfitting, but has not improved validation error.
