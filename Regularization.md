@@ -34,3 +34,5 @@ Discussion by Cogswell et al:
 Experimental Results on the Traffic sign problem:
 
 L1W .0005 minimum validation error .0113 No underfitting, but has not improved validation error.
+L1W.005 will set all weights to zero.
+
