@@ -33,13 +33,13 @@ Let's look at the reconstruction of example 4 from the patches above:
 
     Sqrt[Total[diff^2, 3]/(256*10000)]
 
-0.0820605
+0.0814755
 
 Compare with the standard deviation of the image patches:
 
     StandardDeviation[Flatten[vecs[[1 ;; 10000]]]]
 
-0.302493
+0.301746
 
 We've explained around 73% of the standard deviation
 
