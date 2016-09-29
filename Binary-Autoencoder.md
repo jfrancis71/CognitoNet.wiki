@@ -17,6 +17,11 @@ Trained with learning rate .001 and no momentum. Loss function is cross entropy.
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/Autoencoders/Binary/Filters.png)
 
+For interest let's try that, but allowing for 64 hidden units instead:
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Training/Autoencoders/Binary/Filters64.png)
+
+
 Reference:
 
 Exploring Strategies for Training Deep Neural Networks, Larochelle et al. See figure 7.
