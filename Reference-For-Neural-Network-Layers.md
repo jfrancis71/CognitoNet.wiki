@@ -26,6 +26,10 @@ Many layer types are supported:
 4 Utility Layers
  * [Dropout](https://github.com/jfrancis71/CognitoNet/wiki/Dropout)
 
+5 GPU Layers
+ * [GPU](https://github.com/jfrancis71/CognitoNet/wiki/GPU-Layers)
+
+
 The neural network data structure holds all the parameters relevant for defining a neural network, eg biases for all the neurons in the model and all the weights and convolutional weight masks. This is typically around 500KB of data for the types of neural models this library is designed to work with.
 
 All the Neural Network layers are defined in the file CNNeuralLayers.m
