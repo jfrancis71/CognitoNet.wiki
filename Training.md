@@ -8,6 +8,8 @@ Training functions support momentum, Nesterov momentum, and have checkpointing l
 
 [CIFAR 10](https://github.com/jfrancis71/CognitoNet/wiki/CIFAR%2010%20Training)
 
+[DogNet](https://github.com/jfrancis71/CognitoNet/wiki/DogNet)
+
 [FaceNet1](https://github.com/jfrancis71/CognitoNet/wiki/FaceNet1)
 
 [FaceNet2](https://github.com/jfrancis71/CognitoNet/wiki/FaceNet2)
