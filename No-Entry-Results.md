@@ -13,7 +13,7 @@ To make analysis tractable we will adopt the following methodology. We will assu
 |[Detector 2](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Detector2)|.0091   
 |[Detector 3](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Detector3)|.0082  
 
-On this basis we will select Detector 3 as the winning detector. I have calculated the T-stat for this as about .05 which is really very weak, so this selection is really very tentative.
+On this basis we will select Detector 3 as the winning detector. I have calculated the T-stat for this (against Detector2) as about .05 which is really very weak, so this selection is really very tentative.
 
 A threshold setting of .997 achieves 89% recognition rate on the validation set with 1 false positive out of 2971 negatives. In addition this was also tested on a larger version of the negatives database and achieved 4 false negatives out of 73,768.
 
