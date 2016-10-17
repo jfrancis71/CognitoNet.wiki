@@ -2,4 +2,4 @@
 
 * [Results](https://github.com/jfrancis71/CognitoNet/wiki/No-Entry-Results)
 
-* [Analysis](https://github.com/jfrancis71/CognitoNet/wiki/NN%22Analysis)
+* [Analysis](https://github.com/jfrancis71/CognitoNet/wiki/NN-Analysis)
