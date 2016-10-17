@@ -31,9 +31,10 @@ In these neural layer sequences, the first line indicated neural activations, th
        Show[ImageTake[maxF[[f]], {4, 18}, {4, 18}], 
        ImageSize -> 80]}], {f, 1, 16}]
 
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Analysis/Layer2.png)
+
 It seems that neuron 10 was quite important for recognition. It seems to be looking for a bar with a dark blob above.
 
-![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/Analysis/Layer2.png)
 
     Show[CNHeatMap[{lay3, deltan[[10, 1, All, 1, 1]]}], ImageSize -> 640]
 
