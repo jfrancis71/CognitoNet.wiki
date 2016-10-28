@@ -18,4 +18,4 @@ Training functions support momentum, Nesterov momentum, and have checkpointing l
 
 [Preliminary discussion on Regularizers](https://github.com/jfrancis71/CognitoNet/wiki/Regularization)
 
-Note have also tried a type of unsupervised pretraining, where it learns to tell if image is correct way up or not (for faces) in the hope that this makes it easier to learn face detection. It learnt less effectively from this pretraining.
+[Pretraining](https://github.com/jfrancis71/CognitoNet/wiki/Use-of-visual-knowledge-as-a-pretrainer)
