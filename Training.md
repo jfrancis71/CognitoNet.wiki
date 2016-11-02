@@ -19,3 +19,5 @@ Training functions support momentum, Nesterov momentum, and have checkpointing l
 [Preliminary discussion on Regularizers](https://github.com/jfrancis71/CognitoNet/wiki/Regularization)
 
 [Pretraining](https://github.com/jfrancis71/CognitoNet/wiki/Use-of-visual-knowledge-as-a-pretrainer)
+
+[Experimentation](https://github.com/jfrancis71/CognitoNet/wiki/Experimentation)
