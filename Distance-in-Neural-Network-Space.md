@@ -66,6 +66,18 @@ We can use this 1024-space to connect images together. We can define two images 
 
 Notice it looks as if many of the images are clustering in a semantic sense. Look at the two trucks in the middle top, one red and the other yellow. Notice they are connected even though the images have little in the way of color similarity.
 
+We can also look at the cosine distance between the row vectors that comprise the final output class layer:
+
+    Graph[CIFAR10CategoryIndexToTxtLabelMap,
+       Map[CIFAR10CategoryIndexToTxtLabelMap[[#[[1]]]] <-> CIFAR10CategoryIndexToTxtLabelMap[[#[[2]]]] &,
+          Select[Position[Table[
+             CosineDistance[model[[18, 2, x1]], model[[18, 2, x2]]],
+             {x1, 1, 10}, {x2, 1, 10}],
+          x_ /; x < .945], #[[1]] > #[[2]] &]],
+       VertexLabels -> Automatic]
+
+![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/playground/Out1.png)
+
 #Reference
 
 ImageNet Classification with Deep Convolutional Neural Networks, 
