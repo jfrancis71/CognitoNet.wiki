@@ -68,13 +68,17 @@ Notice it looks as if many of the images are clustering in a semantic sense. Loo
 
 We can also look at the cosine distance between the row vectors that comprise the final output class layer:
 
-    Graph[CIFAR10CategoryIndexToTxtLabelMap,
-       Map[CIFAR10CategoryIndexToTxtLabelMap[[#[[1]]]] <-> CIFAR10CategoryIndexToTxtLabelMap[[#[[2]]]] &,
-          Select[Position[Table[
-             CosineDistance[model[[18, 2, x1]], model[[18, 2, x2]]],
-             {x1, 1, 10}, {x2, 1, 10}],
-          x_ /; x < .945], #[[1]] > #[[2]] &]],
-       VertexLabels -> Automatic]
+    edge = Flatten[
+       Table[CIFAR10CategoryIndexToTxtLabelMap[[u + 1]] <-> 
+       CIFAR10CategoryIndexToTxtLabelMap[[v + 1]], {u, 0, 8}, {v, u + 1, 
+       9}]]
+    weight = Flatten[
+       Table[CosineDistance[model[[18, 2, u + 1]], 
+       model[[18, 2, v + 1]]]^3, {u, 0, 8}, {v, u + 1, 9}]];
+    g = Graph[edge, EdgeWeight -> weight, VertexLabels -> Automatic, 
+       GraphLayout -> {"SpringElectricalEmbedding", 
+       "EdgeWeighted" -> True}]
+    HighlightGraph[g, FindSpanningTree[g], GraphHighlightStyle -> "Thick"]
 
 ![output](https://github.com/jfrancis71/CognitoNet/blob/master/doc/images/playground/Out1.png)
 
