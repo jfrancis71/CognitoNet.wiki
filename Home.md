@@ -1,4 +1,4 @@
-Note this project is no longer being supported. Please see the front page [README.md](https://github.com/jfrancis71/CognitoNet/wiki/README.md) for details and migration strategy.
+Note this project is no longer being supported. Please see the front page [README.md](https://github.com/jfrancis71/CognitoNet/) for details and migration strategy.
 
 # Welcome to CognitoNet.
 
